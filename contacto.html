@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Diseño adaptable -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Descripción del sitio -->
+    <meta
+        name="description"
+        content="Solicita información sobre la carrera de Sociología de la Universidad XYZ."
+    >
+
+    <title>Contacto | Universidad XYZ</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <!-- Acceso directo al contenido -->
+    <a class="visually-hidden-focusable" href="#contenido-principal">
+        Ir al contenido principal
+    </a>
+
+    <!-- Encabezado -->
+    <header>
+        <!-- Menú principal -->
+        <nav
+            class="navbar navbar-expand-lg"
+            data-bs-theme="dark"
+            aria-label="Navegación principal"
+        >
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    Universidad XYZ
+                </a>
+
+                <!-- Botón del menú móvil -->
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Abrir o cerrar el menú"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Enlaces de navegación -->
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                Inicio
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="programa.html">
+                                Programa
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a
+                                class="nav-link active"
+                                href="contacto.html"
+                                aria-current="page"
+                            >
+                                Contacto
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main id="contenido-principal">
+        <!-- Presentación -->
+        <section class="bg-primary text-white py-5">
+            <div class="container">
+                <h1 class="display-5 fw-bold">
+                    Solicita información
+                </h1>
+
+                <p class="lead mb-0">
+                    Comunícate con el equipo de admisión y conoce más sobre
+                    la carrera profesional de Sociología.
+                </p>
+            </div>
+        </section>
+
+        <!-- Formulario y datos -->
+        <section class="py-5" aria-labelledby="formulario-titulo">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-12 col-lg-7">
+                        <h2 id="formulario-titulo">
+                            Formulario de contacto
+                        </h2>
+
+                        <p>
+                            Los campos marcados con * son obligatorios.
+                        </p>
+
+                        <!-- Formulario de admisión -->
+                        <form id="formulario-contacto" novalidate>
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">
+                                    Nombres y apellidos *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="nombre"
+                                    name="nombre"
+                                    minlength="3"
+                                    autocomplete="name"
+                                    required
+                                >
+
+                                <div class="invalid-feedback">
+                                    Ingresa tus nombres y apellidos.
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="correo" class="form-label">
+                                    Correo electrónico *
+                                </label>
+
+                                <input
+                                    type="email"
+                                    class="form-control"
+                                    id="correo"
+                                    name="correo"
+                                    autocomplete="email"
+                                    required
+                                >
+
+                                <div class="invalid-feedback">
+                                    Ingresa un correo electrónico válido.
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="telefono" class="form-label">
+                                    Teléfono *
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    class="form-control"
+                                    id="telefono"
+                                    name="telefono"
+                                    inputmode="numeric"
+                                    pattern="[0-9]{9}"
+                                    maxlength="9"
+                                    autocomplete="tel"
+                                    aria-describedby="ayuda-telefono"
+                                    required
+                                >
+
+                                <div id="ayuda-telefono" class="form-text">
+                                    Ingresa nueve números sin espacios.
+                                </div>
+
+                                <div class="invalid-feedback">
+                                    Ingresa un teléfono de nueve números.
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="consulta" class="form-label">
+                                    Tipo de consulta *
+                                </label>
+
+                                <select
+                                    class="form-select"
+                                    id="consulta"
+                                    name="consulta"
+                                    required
+                                >
+                                    <option value="" selected disabled>
+                                        Selecciona una opción
+                                    </option>
+
+                                    <option value="admision">
+                                        Proceso de admisión
+                                    </option>
+
+                                    <option value="programa">
+                                        Información académica
+                                    </option>
+
+                                    <option value="costos">
+                                        Costos y financiamiento
+                                    </option>
+
+                                    <option value="otra">
+                                        Otra consulta
+                                    </option>
+                                </select>
+
+                                <div class="invalid-feedback">
+                                    Selecciona un tipo de consulta.
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">
+                                    Mensaje *
+                                </label>
+
+                                <textarea
+                                    class="form-control"
+                                    id="mensaje"
+                                    name="mensaje"
+                                    rows="5"
+                                    minlength="10"
+                                    required
+                                ></textarea>
+
+                                <div class="invalid-feedback">
+                                    Escribe un mensaje de al menos 10 caracteres.
+                                </div>
+                            </div>
+
+                            <div class="form-check mb-4">
+                                <input
+                                    class="form-check-input"
+                                    type="checkbox"
+                                    id="aceptacion"
+                                    name="aceptacion"
+                                    required
+                                >
+
+                                <label
+                                    class="form-check-label"
+                                    for="aceptacion"
+                                >
+                                    Acepto el uso de mis datos para recibir
+                                    información sobre el programa. *
+                                </label>
+
+                                <div class="invalid-feedback">
+                                    Debes aceptar el uso de tus datos.
+                                </div>
+                            </div>
+
+                            <button class="btn btn-primary btn-lg" type="submit">
+                                Enviar solicitud
+                            </button>
+
+                            <!-- Mensaje del formulario -->
+                            <div
+                            id="mensaje-formulario"
+                            class="alert alert-success mt-4 d-none"
+                            role="status"
+                            aria-live="polite"
+                            tabindex="-1"
+>
+    Tu solicitud fue registrada correctamente.
+</div>
+                        </form>
+                    </div>
+
+                    <div class="col-12 col-lg-5">
+                        <aside class="bg-light border rounded p-4">
+                            <h2 class="h4">
+                                Información de admisión
+                            </h2>
+
+                            <address>
+                                <p>
+                                    <strong>Dirección:</strong><br>
+                                    Av. Universitaria 123, Lima, Perú
+                                </p>
+
+                                <p>
+                                    <strong>Teléfono:</strong><br>
+                                    <a href="tel:+5115550101">
+                                        (01) 555-0101
+                                    </a>
+                                </p>
+
+                                <p>
+                                    <strong>Correo:</strong><br>
+                                    <a href="mailto:admision@universidadxyz.edu.pe">
+                                        admision@universidadxyz.edu.pe
+                                    </a>
+                                </p>
+
+                                <p class="mb-0">
+                                    <strong>Horario:</strong><br>
+                                    Lunes a viernes<br>
+                                    8:00 a. m. a 6:00 p. m.
+                                </p>
+                            </address>
+
+                            <p class="small text-secondary mt-4 mb-0">
+                                Los datos de contacto son demostrativos para
+                                este proyecto académico.
+                            </p>
+                        </aside>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-black text-white py-4">
+        <div class="container text-center">
+            <p class="fw-semibold mb-1">
+                Universidad XYZ
+            </p>
+
+            <p class="mb-1">
+                Facultad de Ciencias Sociales
+            </p>
+
+            <p class="mb-0">
+                &copy; 2026 Universidad XYZ
+            </p>
+        </div>
+    </footer>
+
+    <!-- Funciones de Bootstrap -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    ></script>
+
+    <!-- JavaScript propio -->
+    <script src="js/app.js"></script>
+</body>
+</html>

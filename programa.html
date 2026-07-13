@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Diseño adaptable -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Descripción del sitio -->
+    <meta
+        name="description"
+        content="Información académica de la carrera profesional de Sociología de la Universidad XYZ."
+    >
+
+    <title>Programa de Sociología | Universidad XYZ</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <!-- Acceso directo al contenido -->
+    <a class="visually-hidden-focusable" href="#contenido-principal">
+        Ir al contenido principal
+    </a>
+
+    <!-- Encabezado -->
+    <header>
+        <!-- Menú principal -->
+        <nav
+            class="navbar navbar-expand-lg"
+            data-bs-theme="dark"
+            aria-label="Navegación principal"
+        >
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    Universidad XYZ
+                </a>
+
+                <!-- Botón del menú móvil -->
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Abrir o cerrar el menú"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Enlaces de navegación -->
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                Inicio
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a
+                                class="nav-link active"
+                                href="programa.html"
+                                aria-current="page"
+                            >
+                                Programa
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">
+                                Contacto
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main id="contenido-principal">
+        <!-- Presentación -->
+        <section class="bg-primary text-white py-5">
+            <div class="container">
+                <p class="text-uppercase fw-semibold mb-2">
+                    Facultad de Ciencias Sociales
+                </p>
+
+                <h1 class="display-5 fw-bold">
+                    Carrera Profesional de Sociología
+                </h1>
+
+                <p class="lead mb-0">
+                    Formación para comprender los fenómenos sociales y
+                    contribuir al desarrollo de nuestra sociedad.
+                </p>
+            </div>
+        </section>
+
+        <!-- Descripción -->
+        <section class="py-5" aria-labelledby="descripcion-titulo">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-12 col-lg-7">
+                        <h2 id="descripcion-titulo">
+                            Sobre la carrera
+                        </h2>
+
+                        <p>
+                            La carrera de Sociología estudia las relaciones,
+                            instituciones y procesos que forman parte de la
+                            vida en sociedad.
+                        </p>
+
+                        <p>
+                            En la Universidad XYZ, el estudiante aprenderá a
+                            investigar problemas sociales, interpretar
+                            información y desarrollar propuestas orientadas
+                            al bienestar de las comunidades.
+                        </p>
+                    </div>
+
+                    <div class="col-12 col-lg-5">
+                        <div class="border rounded p-4 bg-light">
+                            <h2 class="h4">Datos académicos</h2>
+
+                            <dl class="mb-0">
+                                <dt>Duración</dt>
+                                <dd>10 semestres académicos</dd>
+
+                                <dt>Modalidad</dt>
+                                <dd>Presencial</dd>
+
+                                <dt>Grado académico</dt>
+                                <dd>Bachiller en Sociología</dd>
+
+                                <dt>Título profesional</dt>
+                                <dd class="mb-0">
+                                    Licenciado o licenciada en Sociología
+                                </dd>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Perfil del estudiante -->
+       <!-- Perfil del estudiante -->
+<section class="bg-light py-5" aria-labelledby="perfil-titulo">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-12 col-lg-5">
+                <h2 id="perfil-titulo">
+                    Perfil del estudiante
+                </h2>
+
+                <p>
+                    Esta carrera está dirigida a personas interesadas en:
+                </p>
+
+                <ul>
+                    <li>Comprender los cambios y problemas sociales.</li>
+                    <li>Investigar la realidad de las comunidades.</li>
+                    <li>Analizar información de manera crítica.</li>
+                    <li>Trabajar con diferentes grupos humanos.</li>
+                    <li>Proponer alternativas para el desarrollo social.</li>
+                </ul>
+            </div>
+
+            <div class="col-12 col-lg-7">
+                <!-- Carrusel de experiencias -->
+                <div
+                    id="carruselSociologia"
+                    class="carousel slide"
+                    aria-label="Experiencias formativas de Sociología"
+                >
+                    <!-- Indicadores -->
+                    <div class="carousel-indicators">
+                        <button
+                            type="button"
+                            data-bs-target="#carruselSociologia"
+                            data-bs-slide-to="0"
+                            class="active"
+                            aria-current="true"
+                            aria-label="Mostrar imagen 1"
+                        ></button>
+
+                        <button
+                            type="button"
+                            data-bs-target="#carruselSociologia"
+                            data-bs-slide-to="1"
+                            aria-label="Mostrar imagen 2"
+                        ></button>
+
+                        <button
+                            type="button"
+                            data-bs-target="#carruselSociologia"
+                            data-bs-slide-to="2"
+                            aria-label="Mostrar imagen 3"
+                        ></button>
+                    </div>
+
+                    <!-- Imágenes -->
+                    <div class="carousel-inner rounded">
+                        <div class="carousel-item active">
+                            <img
+                                src="img/carrusel-clase.jpg"
+                                class="d-block w-100 imagen-carrusel"
+                                alt="Estudiantes universitarios participando en una clase de Sociología"
+                            >
+
+                            <div class="carousel-caption">
+                                <div class="fondo-descripcion">
+                                    <h3 class="h5">
+                                        Formación académica
+                                    </h3>
+
+                                    <p class="mb-0">
+                                        Análisis crítico de la realidad social.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <img
+                                src="img/carrusel-investigacion.jpg"
+                                class="d-block w-100 imagen-carrusel"
+                                alt="Estudiantes realizando una actividad de investigación social"
+                                loading="lazy"
+                            >
+
+                            <div class="carousel-caption">
+                                <div class="fondo-descripcion">
+                                    <h3 class="h5">
+                                        Investigación social
+                                    </h3>
+
+                                    <p class="mb-0">
+                                        Aplicación de métodos de investigación.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <img
+                                src="img/carrusel-comunidad.jpg"
+                                class="d-block w-100 imagen-carrusel"
+                                alt="Personas participando en una actividad de trabajo comunitario"
+                                loading="lazy"
+                            >
+
+                            <div class="carousel-caption">
+                                <div class="fondo-descripcion">
+                                    <h3 class="h5">
+                                        Trabajo comunitario
+                                    </h3>
+
+                                    <p class="mb-0">
+                                        Participación en proyectos sociales.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Control anterior -->
+                    <button
+                        class="carousel-control-prev"
+                        type="button"
+                        data-bs-target="#carruselSociologia"
+                        data-bs-slide="prev"
+                    >
+                        <span
+                            class="carousel-control-prev-icon"
+                            aria-hidden="true"
+                        ></span>
+
+                        <span class="visually-hidden">
+                            Imagen anterior
+                        </span>
+                    </button>
+
+                    <!-- Control siguiente -->
+                    <button
+                        class="carousel-control-next"
+                        type="button"
+                        data-bs-target="#carruselSociologia"
+                        data-bs-slide="next"
+                    >
+                        <span
+                            class="carousel-control-next-icon"
+                            aria-hidden="true"
+                        ></span>
+
+                        <span class="visually-hidden">
+                            Imagen siguiente
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- Áreas de formación -->
+        <section class="py-5" aria-labelledby="areas-titulo">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 id="areas-titulo">
+                        Áreas de formación
+                    </h2>
+
+                    <p class="text-secondary">
+                        El programa combina teoría, investigación y aplicación.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    Teoría sociológica
+                                </h3>
+
+                                <p class="card-text">
+                                    Estudia las principales perspectivas
+                                    utilizadas para comprender la sociedad.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    Investigación social
+                                </h3>
+
+                                <p class="card-text">
+                                    Aplica métodos cualitativos y cuantitativos
+                                    para estudiar fenómenos sociales.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    Estadística aplicada
+                                </h3>
+
+                                <p class="card-text">
+                                    Analiza datos para identificar tendencias
+                                    y sustentar conclusiones.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    Políticas públicas
+                                </h3>
+
+                                <p class="card-text">
+                                    Examina programas y decisiones orientadas
+                                    a resolver necesidades colectivas.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    Desarrollo social
+                                </h3>
+
+                                <p class="card-text">
+                                    Diseña propuestas que favorecen la inclusión
+                                    y el bienestar de las comunidades.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    Derechos humanos
+                                </h3>
+
+                                <p class="card-text">
+                                    Analiza la ciudadanía, la diversidad y la
+                                    protección de los derechos fundamentales.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Perfil del egresado -->
+        <section class="bg-light py-5" aria-labelledby="egresado-titulo">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-12 col-lg-6">
+                        <h2 id="egresado-titulo">
+                            Perfil del egresado
+                        </h2>
+
+                        <p>
+                            Al terminar la carrera, el profesional podrá:
+                        </p>
+
+                        <ul>
+                            <li>Diseñar investigaciones sociales.</li>
+                            <li>Elaborar diagnósticos comunitarios.</li>
+                            <li>Analizar cambios y conflictos sociales.</li>
+                            <li>Evaluar programas y políticas públicas.</li>
+                            <li>Gestionar proyectos de desarrollo social.</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-12 col-lg-6">
+                        <h2>Campo laboral</h2>
+
+                        <ul class="list-group">
+                            <li class="list-group-item">
+                                Ministerios y municipalidades
+                            </li>
+
+                            <li class="list-group-item">
+                                Organizaciones no gubernamentales
+                            </li>
+
+                            <li class="list-group-item">
+                                Consultoras de investigación
+                            </li>
+
+                            <li class="list-group-item">
+                                Universidades y centros de investigación
+                            </li>
+
+                            <li class="list-group-item">
+                                Programas de responsabilidad social
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Preguntas frecuentes -->
+        <section class="py-5" aria-labelledby="preguntas-titulo">
+            <div class="container">
+                <h2 id="preguntas-titulo" class="text-center mb-4">
+                    Preguntas frecuentes
+                </h2>
+
+                <div class="accordion" id="preguntasFrecuentes">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button
+                                class="accordion-button"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#respuestaUno"
+                                aria-expanded="true"
+                                aria-controls="respuestaUno"
+                            >
+                                ¿Cuánto dura la carrera?
+                            </button>
+                        </h3>
+
+                        <div
+                            id="respuestaUno"
+                            class="accordion-collapse collapse show"
+                            data-bs-parent="#preguntasFrecuentes"
+                        >
+                            <div class="accordion-body">
+                                La carrera tiene una duración de 10 semestres
+                                académicos, equivalentes a cinco años.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button
+                                class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#respuestaDos"
+                                aria-expanded="false"
+                                aria-controls="respuestaDos"
+                            >
+                                ¿Es necesario dominar estadística?
+                            </button>
+                        </h3>
+
+                        <div
+                            id="respuestaDos"
+                            class="accordion-collapse collapse"
+                            data-bs-parent="#preguntasFrecuentes"
+                        >
+                            <div class="accordion-body">
+                                No es necesario dominarla antes de ingresar.
+                                El programa enseña estadística desde sus
+                                fundamentos y la aplica a la investigación social.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button
+                                class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#respuestaTres"
+                                aria-expanded="false"
+                                aria-controls="respuestaTres"
+                            >
+                                ¿Dónde puede trabajar un sociólogo?
+                            </button>
+                        </h3>
+
+                        <div
+                            id="respuestaTres"
+                            class="accordion-collapse collapse"
+                            data-bs-parent="#preguntasFrecuentes"
+                        >
+                            <div class="accordion-body">
+                                Puede trabajar en instituciones públicas,
+                                empresas, organizaciones sociales, consultoras
+                                y centros de investigación.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section
+            class="bg-dark text-white py-5"
+            aria-labelledby="admision-titulo"
+        >
+            <div class="container text-center">
+                <h2 id="admision-titulo">
+                    ¿Quieres conocer más sobre la carrera?
+                </h2>
+
+                <p>
+                    Solicita información al equipo de admisión.
+                </p>
+
+                <a class="btn btn-info btn-lg" href="contacto.html">
+                    Contactar con admisión
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-black text-white py-4">
+        <div class="container text-center">
+            <p class="fw-semibold mb-1">
+                Universidad XYZ
+            </p>
+
+            <p class="mb-1">
+                Facultad de Ciencias Sociales
+            </p>
+
+            <p class="mb-1">
+                Av. Universitaria 123, Lima, Perú
+            </p>
+
+            <p class="mb-0">
+                &copy; 2026 Universidad XYZ
+            </p>
+        </div>
+    </footer>
+
+    <!-- Funciones de Bootstrap -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    ></script>
+
+    <!-- JavaScript propio -->
+    <script src="js/app.js"></script>
+</body>
+</html>

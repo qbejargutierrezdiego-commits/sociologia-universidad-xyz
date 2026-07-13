@@ -1,0 +1,140 @@
+/* Colores del sitio */
+:root {
+    --color-primario: #0b3d5c;
+    --color-secundario: #087f8c;
+    --color-secundario-oscuro: #05616b;
+    --color-fondo: #f4f7f8;
+    --color-texto: #212529;
+    --color-foco: #ffbf47;
+}
+
+/* Estilos generales */
+body {
+    color: var(--color-texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* Encabezados */
+h1,
+h2,
+h3 {
+    line-height: 1.25;
+}
+
+/* Menú principal */
+.navbar {
+    background-color: var(--color-primario) !important;
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+.nav-link {
+    border-radius: 0.25rem;
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+}
+
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Sección de presentación */
+.bg-primary {
+    background-color: var(--color-primario) !important;
+}
+
+/* Botones principales */
+.btn-primary {
+    background-color: var(--color-secundario);
+    border-color: var(--color-secundario);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-secundario-oscuro);
+    border-color: var(--color-secundario-oscuro);
+}
+
+/* Botón de contacto */
+.btn-info {
+    background-color: #51d1dc;
+    border-color: #51d1dc;
+    color: #102a35;
+    font-weight: 600;
+}
+
+.btn-info:hover {
+    background-color: #8be1e8;
+    border-color: #8be1e8;
+    color: #102a35;
+}
+
+/* Tarjetas */
+.card {
+    border: 1px solid #d7e1e5;
+    box-shadow: 0 0.25rem 0.75rem rgba(11, 61, 92, 0.08);
+}
+
+.card-title {
+    color: var(--color-primario);
+}
+
+/* Fondo secundario */
+.bg-light {
+    background-color: var(--color-fondo) !important;
+}
+
+/* Listas */
+.list-group-item {
+    padding: 1rem;
+}
+
+/* Foco visible */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--color-foco);
+    outline-offset: 3px;
+}
+
+/* Diseño para tablets */
+@media (min-width: 768px) {
+    .card {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+        box-shadow: 0 0.5rem 1rem rgba(11, 61, 92, 0.15);
+        transform: translateY(-4px);
+    }
+}
+
+/* Reduce animaciones según la configuración del usuario */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}
+/* Imágenes del programa */
+.imagen-programa {
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+/* Carrusel del programa */
+.imagen-carrusel {
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.fondo-descripcion {
+    background-color: rgba(11, 36, 54, 0.88);
+    border-radius: 0.5rem;
+    padding: 0.75rem;
+}
